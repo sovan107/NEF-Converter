@@ -72,3 +72,4 @@ structure preservation, quality parameters and skip-on-failure behaviour.
 An integration test runs against real raw files placed in `nef_test_samples/`
 (or the directory given by `NEF_SAMPLE_DIR`); it is skipped when none are present.
 A Nikon D3 sample is already included there.
+# NEF-Converter
