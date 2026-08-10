@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+venv/
+
+# Test sample raws (large binaries, downloaded locally)
+nef_test_samples/
+
+# Conversion output
+NEFConverted_*/
+demo/
+
+# macOS
+.DS_Store
